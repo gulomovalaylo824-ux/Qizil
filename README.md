@@ -1,2 +1,4 @@
 # Qizil
 yaxshi
+gulomova laylo
+
